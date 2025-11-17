@@ -1,0 +1,17 @@
+afdd3d1381920ba1b97e1bf3e946be81 *DESCRIPTION
+26cc7c0fcf4e3b67c127b62fe889f58e *NAMESPACE
+9bbccfebbd8df1f7e7d247491afbdd2f *R/elvar.r
+9c471e15b5e8f2ff1527d320019343c7 *data/datalist
+7859e0a72da5236aa9a6d745187b20f3 *data/exampleNE0.rda
+c70494a60d71259be278f88a455bac53 *data/exampleNE1.rda
+0f8d921d4c472e379e83a411e5293703 *data/exampleTE0.rda
+4103a90088d3c5aae5c3042fa233ef84 *data/exampleTE1.rda
+996ec2d447da2bc66e5315d472802c9c *man/ELmethodVar-package.Rd
+e9552b5ac7a8335f823835e0900e7923 *man/ELvar.Rd
+c7460dd466422fe675d6e8bc1f7f2ada *man/GELvar.Rd
+ac7f004507fe470b84f98724bfd0337a *man/Philist.Rd
+214eb69f2328edf246ec40dbcf8f1076 *man/X.Rd
+802094525bad51c4ad1ec950232cee12 *man/Y.all.Rd
+6a415c9b3bfa4ea917eaa81fad0d9122 *man/beta.all.Rd
+81de280068f751286386c3c64338f756 *man/multiELvar.Rd
+197e1e2547d15c87504becab87282d6f *man/thetastar.Rd
